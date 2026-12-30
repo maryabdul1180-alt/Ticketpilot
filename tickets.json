@@ -1,0 +1,14 @@
+[
+  {"id": "T001", "subject": "My order has not arrived", "body": "I ordered 5 days ago and my package is still not delivered. Order ORD-1001.", "customer_email": "amina@example.com", "order_id": "ORD-1001"},
+  {"id": "T002", "subject": "I want a refund", "body": "The shoes arrived damaged. Can I get my money back? Order ORD-1002.", "customer_email": "bello@example.com", "order_id": "ORD-1002"},
+  {"id": "T003", "subject": "Charged twice", "body": "I was charged twice for the same order ORD-1003. Please fix this.", "customer_email": "chidi@example.com", "order_id": "ORD-1003"},
+  {"id": "T004", "subject": "App keeps crashing", "body": "Every time I open the app and tap checkout, it closes. I cannot buy anything.", "customer_email": "fatima@example.com", "order_id": null},
+  {"id": "T005", "subject": "Wrong item delivered", "body": "I ordered a blue bag but I received a red one. Order ORD-1005.", "customer_email": "grace@example.com", "order_id": "ORD-1005"},
+  {"id": "T006", "subject": "Refund for cancelled order", "body": "I cancelled order ORD-1006 yesterday but I have not received my refund.", "customer_email": "halima@example.com", "order_id": "ORD-1006"},
+  {"id": "T007", "subject": "Delivery address change", "body": "Can I change the delivery address for order ORD-1007 before it ships?", "customer_email": "ibrahim@example.com", "order_id": "ORD-1007"},
+  {"id": "T008", "subject": "Payment failed but money deducted", "body": "My payment for order ORD-1008 failed, but the money left my account.", "customer_email": "joy@example.com", "order_id": "ORD-1008"},
+  {"id": "T009", "subject": "Cannot log in", "body": "I forgot my password and the reset email is not arriving.", "customer_email": "kofi@example.com", "order_id": null},
+  {"id": "T010", "subject": "Item stopped working", "body": "The headphones from order ORD-1010 stopped working after two days. I want a refund.", "customer_email": "laraba@example.com", "order_id": "ORD-1010"},
+  {"id": "T011", "subject": "Where is my package", "body": "Tracking for order ORD-1011 has not moved in three days. Where is it?", "customer_email": "musa@example.com", "order_id": "ORD-1011"},
+  {"id": "T012", "subject": "Do you deliver on Sundays", "body": "Hello, I just want to ask if you deliver on Sundays.", "customer_email": "ngozi@example.com", "order_id": null}
+]
