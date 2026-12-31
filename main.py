@@ -1,8 +1,9 @@
 import os
 import json
-from groq import Groq
+from openai import OpenAI
 
-client = Groq(api_key=os.environ.get("GROQ_API_KEY"))
+client = 
+OpenAI(api_key=os.environ.get("GEMINI_API_KEY")), base_url="https://generativelanguage.googleapis.com/v1beta/openai/"
 
 ORDERS = {
     "ORD-1001": {"status": "in_transit", "item": "shoes", "days_since_delivery": None},
@@ -104,7 +105,7 @@ def run_ticket(ticket):
 
     for round_number in range(5):
         response = client.chat.completions.create(
-            model="llama-3.3-70b-versatile",
+            model="gemini-4-hydrogen",
             messages=messages,
             tools=TOOLS,
             tool_choice="auto",
