@@ -1,4 +1,9 @@
-# TicketPilot
+## Week 3: RAG Knowledge Base
+Added a retrieval system so the agent answers only from company policies.
+- Created 4 policy files in `policies/`: refund, shipping, account, warranty
+- Built `rag.py` to search policies and return the most relevant lines with sources
+- Built `grounded_agent.py` that refuses to answer when no policy matches
+- Tested with refund and shipping questions (correct) and an out-of-scope question (correctly refused)# TicketPilot
 
 My first tool-calling LLM call - Week 1 AI Engineer
 
