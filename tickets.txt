@@ -1,0 +1,3 @@
+Ticket 1: Na yi order jiya amma ban ga confirmation email ba.
+Ticket 2: Na manta password dina, ba na iya shiga account dina.
+Ticket 3: Kudin da aka cire min ya fi na kayan da na saya.
