@@ -1,0 +1,6 @@
+Account Policy
+Customers can reset their password using the Forgot Password link on the login page.
+Accounts are locked after 5 failed login attempts and unlock after 30 minutes.
+Customers can update their email address in account settings after verification.
+To delete an account, customers must contact support and confirm their identity.
+We never ask customers for their password by email or phone.
