@@ -13,7 +13,7 @@ if not tickets:
     print("Babu tickets a tickets.txt")
 else:
     response = client.chat.completions.create(
-        model="gemini-2.5-flash",
+        model="gemini-3.8-flash",
         messages=[
             {"role": "system", "content": "Kai mataimaki ne na customer support. Ka amsa tickets cikin Hausa, a takaice kuma cikin ladabi."},
             {"role": "user", "content": f"Ka karanta wadannan tickets, ka ba da amsa ga kowanne:\n\n{tickets}"}
