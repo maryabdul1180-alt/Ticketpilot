@@ -1,4 +1,39 @@
-## Internship
+# TicketPilot
+
+AI customer support agent for Nigerian SMEs. It classifies support
+tickets, drafts a polite reply, and escalates risky cases to a human.
+
+## API
+
+POST /triage
+
+Request:
+{"ticket_text": "I was charged twice for my order"}
+
+Response:
+{
+  "category": "billing",
+  "priority": "high",
+  "draft_reply": "We are sorry...",
+  "confidence": 0.92,
+  "escalate_to_human": true
+}
+
+## Guardrail
+
+A ticket is escalated to a human when confidence is below 0.70,
+or it mentions refund, payment, fraud, legal, or chargeback.
+
+## Evals
+
+evals.py runs 10 sample tickets with expected categories
+and reports accuracy.
+
+## Run locally
+
+pip install -r requirements.txt
+set GEMINI_API_KEY=your_key_here
+uvicorn app:app --reload## Internship
 
 This project was built during the remote [AI engineer internship](https://www.skill-me-intern.in/internships/ai-engineer?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.
 
