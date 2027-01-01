@@ -1,4 +1,10 @@
-## Week 3: RAG Knowledge Base
+## Internship
+
+This project was built during the remote [AI engineer internship](https://www.skill-me-intern.in/internships/ai-engineer?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.
+
+[![SkillMe AI engineer internship](https://img.shields.io/static/v1?label=SkillMe&message=AI%20engineer%20internship&color=4f46e5)](https://www.skill-me-intern.in/portfolio.html?student_id=5126)
+
+Verified Proof of Work: https://www.skill-me-intern.in/portfolio.html?student_id=5126## Week 3: RAG Knowledge Base
 Added a retrieval system so the agent answers only from company policies.
 - Created 4 policy files in `policies/`: refund, shipping, account, warranty
 - Built `rag.py` to search policies and return the most relevant lines with sources
